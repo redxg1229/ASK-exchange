@@ -8,6 +8,7 @@ class AskExchangeApplicationTests {
 
 	@Test
 	void contextLoads() {
+		
 	}
 
 }
